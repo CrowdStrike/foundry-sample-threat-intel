@@ -23,6 +23,10 @@ The Threat Intelligence Detections Enrichment app is a no-code sample applicatio
 - Provides enriched threat intelligence without requiring users to navigate away
 - Built entirely using no-code capabilities in Foundry
 
+The extension appears in an endpoint detection's side panel:
+
+[![The Threat intelligence analysis extension in a detection's side panel, with the file hash, path, and malware family for the detected file](app_docs/threat-intelligence-analysis.png)](app_docs/threat-intelligence-analysis.png)
+
 ## Prerequisites
 
 - The Foundry CLI (instructions below).
